@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Доска объявлений{% endblock %}</title>
+    <style>
+        body { font-family: sans-serif; max-width: 750px; margin: 20px auto; padding: 0 15px; }
+        nav { background: #eee; padding: 12px; margin-bottom: 20px; }
+        nav a { margin-right: 15px; text-decoration: none; color: #222; }
+        .item { border: 1px solid #ccc; padding: 12px; margin-bottom: 12px; }
+        input, textarea, select { display: block; width: 100%; margin: 6px 0 14px; padding: 6px; }
+        .err { color: darkred; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="{{ url_for('index') }}">Главная</a>
+        <a href="{{ url_for('new_ad') }}">Добавить объявление</a>
+    </nav>
+    {% block content %}{% endblock %}
+</body>
+</html>

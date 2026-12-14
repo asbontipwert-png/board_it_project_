@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ ad.title }}{% endblock %}
+
+{% block content %}
+    <h2>{{ ad.title }}</h2>
+    <p>Категория: {{ ad.category.name }}</p>
+    <p>Цена: <b>{{ ad.price }} ₽</b></p>
+    <p>{{ ad.description }}</p>
+    <hr>
+    <a href="{{ url_for('index') }}">Назад к списку</a>
+{% endblock %}
